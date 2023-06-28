@@ -19,14 +19,14 @@
 - Validade: `03/30	`
 - CVV: `737`
 
-#### American Express 
+#### AMERICAN EXPRESS 
 - Nome Impresso No Cartão: `Kent C. Dodds`
 - CPF: `82321814608`
 - Número Do Cartão: `3700 0000 0000 002`
 - Validade: `03/30	`
 - CVV: `737`
 
-#### Diners
+#### DINERS
 - Nome Impresso No Cartão: `Kent C. Dodds`
 - CPF: `82321814608`
 - Número Do Cartão: `3607 0500 0010 20`
