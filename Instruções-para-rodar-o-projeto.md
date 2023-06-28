@@ -25,6 +25,9 @@ Abra [http://localhost:3000](http://localhost:3000) para visualizar no seu brows
   ```bash
     npm run start
   ```
+>**Note**
+>
+> - Qualquer alteração enviada para a branch `main` acionará o fluxo de deploy para https://afya-challenge-jon.netlify.app/.
 ---
 ## Executar testes
   ```bash
