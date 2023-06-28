@@ -4,7 +4,7 @@ Desenvolver o frontend de um sistema de checkout onde um usuário poderá fazer 
 assinatura anual ou mensal apresentando sucesso ou erro ao submeter o formulário, enviando
 as informações de pagamento para processamento pelo backend.
 
-1. O que devo fazer?
+### O que devo fazer?
 - Criar uma aplicação web simulando um fluxo de compra de produto digital, contendo as
 seguintes telas:
   - Tela de planos
@@ -12,7 +12,7 @@ seguintes telas:
   - Tela de confirmação
 As telas com todas as medidas, cores e textos necessários estão disponíveis no [Figma](https://www.figma.com/file/YqvAioQ7Txa5H3HUb4CYzf/PEBMED_-Testes-Front-end?node-id=1%3A444).
 
-2. Requisitos não funcionais e orientações gerais
+### Requisitos não funcionais e orientações gerais
 - Pode ser feito em react.js, next.js, vue.js ou angular (javascript ou typescript)
 - Os dados devem ser validados (existência e formatos) na inserção/atualização para
 garantir consistência da base;
@@ -84,13 +84,13 @@ teste / script de teste);
 }
 ```
 
-3. O que deverá ser entregue?
+### O que deverá ser entregue?
 - As instruções de como rodar o projeto (use o readme.md);
 - Qualquer artefato que seja relevante para a execução do projeto como arquivos, scripts
 de banco, informações de conexão com o banco e etc (também no readme);
 - O projeto deve ser hospedado no git (bitbucket, github, gitlab, etc) para ser avaliado;
 
- 4. O que será avaliado?
+### O que será avaliado?
 - Funcional (alcançou os requisitos propostos?);
 - Não funcional (alcançou os requisitos propostos?);
 - Utilização de boas práticas (princípios SOLID, code-smells, padrões w3c, etc);
@@ -99,7 +99,7 @@ de banco, informações de conexão com o banco e etc (também no readme);
 - Implementação de testes que garantam que o código está atendendo os requisitos;
 - Documentação (histórico de commits no git, readme, diagramas, padrões);
 
-5. O que será considerado como diferencial?
+### O que será considerado como diferencial?
 - Layout responsivo (mobile-friendly)
 - Fidelidade com o layout proposto e atenção a detalhes (pixel perfect)
 - Testes automatizados (unitários, integrados ou E2E)
