@@ -1,1 +1,0 @@
-- Qualquer alteração enviada para a branch `main` acionará o fluxo de deploy para https://afya-challenge-jon.netlify.app/.
