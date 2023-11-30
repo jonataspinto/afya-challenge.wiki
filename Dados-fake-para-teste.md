@@ -11,6 +11,7 @@
 - Número Do Cartão: `4000 0200 0000 0000`
 - Validade: `03/30	`
 - CVV: `737`
+- CUPOM: `mock`
 
 #### ELO
 - Nome Impresso No Cartão: `Kent C. Dodds`
