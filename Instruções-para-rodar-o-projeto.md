@@ -63,3 +63,15 @@ Acesse [localhost:3000](http://localhost:3000) para visualizar em seu navegador.
   ```bash
     npm run test:watch
   ```
+
+### Testes e2e:
+
+> **Note**
+> O cypress está configurado para acessar o ambiente http://localhost:3000, então o projeto deve estar rodando antes de executar o comando de testes.
+
+Rodando os testes:
+
+```shell
+  npm run test:cypress
+```
+
